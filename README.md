@@ -1,4 +1,5 @@
 <!-- <h1> <p "font-size:200px;"><img align="left" src="https://github.com/SoftFever/OrcaSlicer/blob/main/resources/images/OrcaSlicer.ico" width="100">  -->
+- Habit Networks is 3D printing and needed a linux Klipper version for our 45° printer from IdeaForge
 
 IdeaFormer -- Professional 3D Printer </p> </h1>
 
